@@ -1,0 +1,61 @@
+* {
+	font-size: 18px;
+	font-family: Hack Nerd Font Mono;
+}
+
+window#waybar {
+	background: rgba(0, 0, 0, 0);
+	color: #fbf1c7;
+}
+
+#workspaces,
+#clock,
+#pulseaudio,
+#memory,
+#cpu,
+#battery,
+#disk,
+#tray {
+	background: rgba(0, 0, 0, 0);;
+}
+
+#workspaces button {
+	padding: 0 2px;
+	color: #EBDBB2;
+}
+#workspaces button.focused {
+	color: #B8231D;
+}
+#workspaces button.active {
+  color: #D79921;
+}
+#workspaces button:hover {
+	box-shadow: inherit;
+	text-shadow: inherit;
+}
+#workspaces button:hover {
+	background: #EBDBB2;
+	padding: 0 3px;
+}
+
+#pulseaudio {
+  color: #689D6A;
+}
+#cpu {
+  color: #D79921;
+}
+#memory {
+  color: #458588;
+}
+#battery {
+  color: #CC241D;
+}
+
+#clock,
+#pulseaudio,
+#memory,
+#cpu,
+#battery,
+#disk {
+	padding: 0 10px;
+}
