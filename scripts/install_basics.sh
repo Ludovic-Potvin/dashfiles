@@ -11,6 +11,9 @@ sudo pacman -S hyprlock
 sudo pacman -S hyprshot
 sudo pacman -S hyprpicker
 
+# Install
+sudo pacman -S stow
+
 # Extra
 sudo pacman -S cava
 sudo pacman -S fastfetch
